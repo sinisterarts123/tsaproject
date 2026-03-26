@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add a Resource | STL Community Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">STL Community<span>Hub</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="events.html">Sports Events</a></li>
+    <li><a href="submit.html" class="active">Add a Resource</a></li>
+    <li><a href="reference.html">References</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">Menu</button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <span class="hero-tag">Community Contribution</span>
+    <h1>Add a Resource</h1>
+    <p>Know of a St. Louis organization or program that should be listed here? Submit it below and our team will review and add it within 3–5 business days.</p>
+  </div>
+</div>
+
+<section style="background:var(--warm);">
+  <div class="form-layout reveal">
+    <div class="form-intro-box">
+      <h3>Why Submit a Resource?</h3>
+      <p>This directory is community-powered. The more St. Louis organizations we list, the more residents we can help. Whether it's a small neighborhood program or a major regional non-profit, every listing matters.</p>
+      <div class="checklist">
+        <div class="check-item"><div class="check-dot"></div>Open to anyone — residents, volunteers, or organizations themselves</div>
+        <div class="check-item"><div class="check-dot"></div>All submissions reviewed within 3–5 business days</div>
+        <div class="check-item"><div class="check-dot"></div>Listing is always free — no fees, ever</div>
+        <div class="check-item"><div class="check-dot"></div>Resources can serve any category of need</div>
+        <div class="check-item"><div class="check-dot"></div>You will be notified by email when the listing goes live</div>
+        <div class="check-item"><div class="check-dot"></div>Resources must be located in or directly serve the greater St. Louis region</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="success-msg" id="successMsg">
+        <div style="font-size:1.8rem; margin-bottom:0.5rem; color:var(--sage);">Submission Received</div>
+        <h4>Thank You for Your Contribution!</h4>
+        <p>We will review the resource and have it listed within 3–5 business days. You will receive a confirmation email once it goes live in the directory.</p>
+      </div>
+      <form class="resource-form" id="resourceForm">
+        <div class="form-group">
+          <label for="orgName">Organization / Resource Name *</label>
+          <input type="text" id="orgName" placeholder="e.g., Operation Food Search" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="category">Category *</label>
+            <select id="category" required>
+              <option value="">Select a category...</option>
+              <option>Food</option>
+              <option>Health</option>
+              <option>Mental Health</option>
+              <option>Housing</option>
+              <option>Education</option>
+              <option>Employment</option>
+              <option>Youth</option>
+              <option>Seniors</option>
+              <option>Legal</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="(314) 555-0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="address">Address / Location *</label>
+          <input type="text" id="address" placeholder="123 Main St, St. Louis, MO 63101" required>
+        </div>
+        <div class="form-group">
+          <label for="website">Website URL</label>
+          <input type="url" id="website" placeholder="https://example.org">
+        </div>
+        <div class="form-group">
+          <label for="hours">Hours of Operation</label>
+          <input type="text" id="hours" placeholder="Mon–Fri: 9AM – 5PM">
+        </div>
+        <div class="form-group">
+          <label for="description">Description of Services *</label>
+          <textarea id="description" placeholder="Briefly describe what this resource offers to the St. Louis community..." required></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="submitterName">Your Name *</label>
+            <input type="text" id="submitterName" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label for="submitterEmail">Your Email *</label>
+            <input type="email" id="submitterEmail" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Additional Notes</label>
+          <textarea id="notes" placeholder="Eligibility requirements, languages served, special programs, etc." style="min-height:70px;"></textarea>
+        </div>
+        <button type="submit" class="btn-forest" style="padding:15px 32px; font-size:0.95rem;">Submit Resource</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>STL Community<span>Hub</span></h3>
+      <p>A free directory of St. Louis community resources connecting residents with the support they need.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resource Directory</a></li>
+        <li><a href="events.html">Sports Events</a></li>
+        <li><a href="submit.html">Add a Resource</a></li>
+        <li><a href="reference.html">References</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Help</h4>
+      <ul>
+        <li><a href="#">Dial 2-1-1</a></li>
+        <li><a href="resources.html">Browse Resources</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Crisis Lines</h4>
+      <ul>
+        <li><a href="#">2-1-1 (General)</a></li>
+        <li><a href="#">(314) 647-4357</a></li>
+        <li><a href="#">(314) 533-2241</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 St. Louis Community Resource Hub.</span>
+    <span>All resources are free or low-cost.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+document.getElementById("resourceForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  this.style.display = "none";
+  document.getElementById("successMsg").classList.add("show");
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>

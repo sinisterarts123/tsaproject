@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Louis Community Resource Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">STL Community<span>Hub</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="events.html"> Sports Events</a></li>
+    <li><a href="submit.html">Add a Resource</a></li>
+    <li><a href="reference.html">References</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">Menu</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+<div class="hero-pattern"></div>
+<div class="hero-img">
+  <img src="arch.jpg" alt="Gateway Arch, St. Louis, Missouri">
+</div>
+    <h1 class="hero-title">Your City.<br><span>Your Resources.</span></h1>
+    <p class="hero-sub">One place to discover non-profits, support services, sports events, and programs designed to uplift every resident of the greater St. Louis region.</p>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">25+</span>
+      <span class="stat-label">Organizations</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">10</span>
+      <span class="stat-label">Categories</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">Free</span>
+      <span class="stat-label">Always</span>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTLIGHTS -->
+<section id="spotlights">
+  <div class="reveal">
+    <p class="section-tag">Community Spotlights</p>
+    <h2 class="section-title">Organizations Making a Difference</h2>
+    <p class="section-sub">These St. Louis organizations go above and beyond to serve our community. Learn how they can help you or someone you know.</p>
+  </div>
+  <div class="spotlight-grid reveal">
+
+    <div class="spotlight-card">
+      <div class="card-accent"></div>
+      <div class="card-body">
+        <span class="spotlight-badge">Featured</span>
+        <p class="card-category">Food Security</p>
+        <h3 class="card-name">Operation Food Search</h3>
+        <p class="card-desc">Missouri's largest independent food bank, established in 1981. Each month, Operation Food Search helps feed over 200,000 individuals struggling with hunger through emergency food distribution, nutrition education, Operation Backpack, and summer meals programs.</p>
+        <div class="card-meta">
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            1644 Lotsie Blvd, St. Louis, MO 63132
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Mon–Fri: 8AM – 5PM
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 5.17a2 2 0 011.55-1.99h3.09A2 2 0 019.5 5a12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 11.1a16 16 0 006.29 6.29l1.18-1.18a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            (314) 726-5355
+          </div>
+        </div>
+        <a href="resources.html" class="card-link">View in Directory</a>
+      </div>
+    </div>
+
+    <div class="spotlight-card">
+      <div class="card-accent gold"></div>
+      <div class="card-body">
+        <span class="spotlight-badge">Featured</span>
+        <p class="card-category">Mental Health</p>
+        <h3 class="card-name">Provident Behavioral Health</h3>
+        <p class="card-desc">Founded in 1860, Provident is one of the region's oldest and largest accredited agencies addressing behavioral health issues. They offer counseling, psychiatric services, 24/7 crisis intervention, and suicide prevention support across six St. Louis area locations.</p>
+        <div class="card-meta">
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            2650 Olive St, St. Louis, MO 63103
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Mon–Fri: 9AM – 5PM | Crisis Line: 24/7
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 5.17a2 2 0 011.55-1.99h3.09A2 2 0 019.5 5a12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 11.1a16 16 0 006.29 6.29l1.18-1.18a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            Appointments: (314) 533-8200 | Crisis: (314) 647-4357
+          </div>
+        </div>
+        <a href="resources.html" class="card-link">View in Directory</a>
+      </div>
+    </div>
+
+    <div class="spotlight-card">
+      <div class="card-accent rust"></div>
+      <div class="card-body">
+        <span class="spotlight-badge">Featured</span>
+        <p class="card-category">Youth &amp; Housing</p>
+        <h3 class="card-name">Covenant House Missouri</h3>
+        <p class="card-desc">Since 1998, Covenant House Missouri has been the only housing provider in St. Louis openly accepting youth ages 16–24 experiencing homelessness. They provide emergency shelter, mental and physical health care, education, employment services, and wraparound support — all at no cost.</p>
+        <div class="card-meta">
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            2727 N. Kingshighway Blvd, St. Louis, MO 63113
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Emergency Services: 24/7
+          </div>
+          <div class="card-meta-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 5.17a2 2 0 011.55-1.99h3.09A2 2 0 019.5 5a12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 11.1a16 16 0 006.29 6.29l1.18-1.18a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            (314) 533-2241
+          </div>
+        </div>
+        <a href="resources.html" class="card-link">View in Directory</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUICK CATEGORIES -->
+<section id="categories">
+  <div class="reveal">
+    <p class="section-tag">Browse by Need</p>
+    <h2 class="section-title">What Are You Looking For?</h2>
+    <p class="section-sub">Find resources in the categories that matter most to you and your family.</p>
+  </div>
+  <div class="cat-grid reveal">
+    <a href="resources.html?cat=Food" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>
+      </div>
+      <h3>Food &amp; Nutrition</h3>
+      <p>Pantries, meal programs, hunger relief</p>
+    </a>
+    <a href="resources.html?cat=Health" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <h3>Health &amp; Medical</h3>
+      <p>Clinics, screenings, healthcare access</p>
+    </a>
+    <a href="resources.html?cat=Mental Health" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+      </div>
+      <h3>Mental Health</h3>
+      <p>Counseling, crisis support, therapy</p>
+    </a>
+    <a href="resources.html?cat=Housing" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h3>Housing</h3>
+      <p>Shelter, rental assistance, housing support</p>
+    </a>
+    <a href="resources.html?cat=Education" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+      </div>
+      <h3>Education</h3>
+      <p>GED, tutoring, literacy, college access</p>
+    </a>
+    <a href="resources.html?cat=Employment" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      </div>
+      <h3>Employment</h3>
+      <p>Job training, placement, career help</p>
+    </a>
+    <a href="resources.html?cat=Legal" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Legal Aid</h3>
+      <p>Free civil legal help, tenant rights</p>
+    </a>
+    <a href="resources.html?cat=Seniors" class="cat-card">
+      <div class="cat-icon">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <h3>Senior Services</h3>
+      <p>Programs and support for older adults</p>
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT STL SECTION -->
+<section id="about-stl">
+  <div class="about-grid reveal">
+    <div class="about-text">
+      <p class="section-tag">About This Hub</p>
+      <h2 class="section-title">Built for the St. Louis Community</h2>
+      <p>The St. Louis Community Resource Hub is a free, publicly accessible directory connecting residents of St. Louis City, St. Louis County, and the surrounding region with the non-profit organizations, government programs, and community services available to them.</p>
+      <p>Whether you are facing a housing crisis, struggling with food insecurity, seeking mental health support, or simply looking for educational and employment resources, this hub is designed to help you find what you need — quickly and without cost.</p>
+      <p>Call <strong>2-1-1</strong> anytime to be connected with local health and human service agencies through the United Way of Greater St. Louis helpline.</p>
+      <a href="resources.html" class="btn-primary">Browse All Resources</a>
+    </div>
+    <div class="about-callout">
+      <h3>Need Immediate Help?</h3>
+      <div class="hotline-list">
+        <div class="hotline-item">
+          <span class="hotline-label">General Services Hotline</span>
+          <span class="hotline-num">Dial 2-1-1</span>
+        </div>
+        <div class="hotline-item">
+          <span class="hotline-label">Crisis &amp; Suicide Prevention</span>
+          <span class="hotline-num">(314) 647-4357</span>
+        </div>
+        <div class="hotline-item">
+          <span class="hotline-label">Hunger Hotline (24/7)</span>
+          <span class="hotline-num">(314) 726-5355</span>
+        </div>
+        <div class="hotline-item">
+          <span class="hotline-label">Youth Shelter (24/7)</span>
+          <span class="hotline-num">(314) 533-2241</span>
+        </div>
+        <div class="hotline-item">
+          <span class="hotline-label">Legal Aid Intake</span>
+          <span class="hotline-num">(314) 534-4200</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>STL Community<span>Hub</span></h3>
+      <p>A free, community-powered directory of local resources, services, and programs — built to connect every St. Louis resident with the support they need.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resource Directory</a></li>
+        <li><a href="events.html">Sports Events</a></li>
+        <li><a href="submit.html">Add a Resource</a></li>
+        <li><a href="reference.html">References</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="resources.html?cat=Food">Food &amp; Nutrition</a></li>
+        <li><a href="resources.html?cat=Health">Health &amp; Medical</a></li>
+        <li><a href="resources.html?cat=Mental Health">Mental Health</a></li>
+        <li><a href="resources.html?cat=Housing">Housing</a></li>
+        <li><a href="resources.html?cat=Legal">Legal Aid</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Help</h4>
+      <ul>
+        <li><a href="#">Dial 2-1-1</a></li>
+        <li><a href="events.html">Upcoming Events</a></li>
+        <li><a href="submit.html">Submit a Resource</a></li>
+        <li><a href="reference.html">Reference Page</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 St. Louis Community Resource Hub. Built for the community, by the community.</span>
+    <span>All resources are free or low-cost.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

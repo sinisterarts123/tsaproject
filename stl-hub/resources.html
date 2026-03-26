@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resource Directory | STL Community Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">STL Community<span>Hub</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html" class="active">Resources</a></li>
+    <li><a href="events.html">Sports Events</a></li>
+    <li><a href="submit.html">Add a Resource</a></li>
+    <li><a href="reference.html">References</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">Menu</button>
+</nav>
+
+<div class="page-hero" style="position:relative; overflow:hidden;">
+  <img src="compassion.jpg" alt="St. Louis resources" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.18; z-index:0;">
+  <div class="page-hero-content" style="position:relative; z-index:1;">
+    <span class="hero-tag">St. Louis Resource Directory</span>
+    <h1>Find What You Need</h1>
+    <p>Search and filter our directory of real St. Louis non-profits, support services, and community programs. All services are free or low-cost.</p>
+  </div>
+</div>
+
+<section style="background:var(--cream); padding:60px 5% 80px;">
+  <div class="hub-controls">
+    <div class="search-wrap">
+      <svg class="search-icon" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search by name, description, or keyword...">
+    </div>
+    <div class="filter-wrap" id="filterBtns">
+      <button class="filter-btn active" data-cat="All">All</button>
+      <button class="filter-btn" data-cat="Food">Food</button>
+      <button class="filter-btn" data-cat="Health">Health</button>
+      <button class="filter-btn" data-cat="Mental Health">Mental Health</button>
+      <button class="filter-btn" data-cat="Housing">Housing</button>
+      <button class="filter-btn" data-cat="Education">Education</button>
+      <button class="filter-btn" data-cat="Employment">Employment</button>
+      <button class="filter-btn" data-cat="Youth">Youth</button>
+      <button class="filter-btn" data-cat="Seniors">Seniors</button>
+      <button class="filter-btn" data-cat="Legal">Legal</button>
+    </div>
+  </div>
+  <p class="results-meta" id="resultsMeta"></p>
+  <div class="hub-grid" id="hubGrid"></div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>STL Community<span>Hub</span></h3>
+      <p>A free directory of St. Louis community resources connecting residents with the support they need.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resource Directory</a></li>
+        <li><a href="events.html">Sports Events</a></li>
+        <li><a href="submit.html">Add a Resource</a></li>
+        <li><a href="reference.html">References</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Help</h4>
+      <ul>
+        <li><a href="#">Dial 2-1-1</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="submit.html">Submit Resource</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Crisis Lines</h4>
+      <ul>
+        <li><a href="#">2-1-1 (General)</a></li>
+        <li><a href="#">(314) 647-4357</a></li>
+        <li><a href="#">(314) 533-2241</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 St. Louis Community Resource Hub.</span>
+    <span>All resources are free or low-cost.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+// Pre-select category from URL param
+window.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(window.location.search);
+  const cat = params.get('cat');
+  if (cat) {
+    const btn = document.querySelector(`.filter-btn[data-cat="${cat}"]`);
+    if (btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activecat = cat;
+    }
+  }
+  applyFilters();
+});
+</script>
+</body>
+</html>

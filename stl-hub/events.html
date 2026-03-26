@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sports Events | STL Community Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">STL Community<span>Hub</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="events.html" class="active">Sports Events</a></li>
+    <li><a href="submit.html">Add a Resource</a></li>
+    <li><a href="reference.html">References</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">Menu</button>
+</nav>
+
+<div class="page-hero" style="position:relative; overflow:hidden;">
+  <img src="events2.jpg" alt="St. Louis community events" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.18; z-index:0;">
+  <div class="page-hero-content" style="position:relative; z-index:1;">
+    <span class="hero-tag">St. Louis Sports</span>
+    <h1>Upcoming Sports Events</h1>
+    <p>Engaging in sports is a beautiful way to make friends, build relationships, and connect with the community on another level. Our city loves our sports. You might too.</p>
+  </div>
+</div>
+
+<!-- INTRO / NOTICE -->
+<section id="events-section" style="padding-top:0; position:relative; overflow:hidden;">
+  <img src="events3.jpg" alt="St. Louis community event" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.12; z-index:0;">
+  <div style="padding: 60px 5% 90px; position:relative; z-index:1;">
+    <h2 class="section-title">Blues | Cardinals | City</h2>
+  </div>
+</section>
+
+<!-- EVENTS LISTING -->
+<section id="events-section" style="padding-top:0; position:relative; overflow:hidden;">
+  <img src="events.jpg" alt="St. Louis community event" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.12; z-index:0;">
+  <div style="padding: 60px 5% 90px; position:relative; z-index:1;">
+    <div class="reveal">
+      <p class="section-tag" style="color:var(--mint)">Spring 2026</p>
+      <h2 class="section-title" style="color:var(--cream)">Sports Calendar</h2>
+    </div>
+    <div class="events-grid reveal">
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">13</span></div>
+        <div class="event-name">St. Louis Blues v. Minnesota Wild</div>
+        <div class="event-org">NHL</div>
+        <div class="event-loc">Enterprise Center</div>
+        <div class="event-desc">St. Louis welcomes Minnesota in the Enterprise Center.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">14</span></div>
+        <div class="event-name">St. Louis Cardinals v. Cleveland Guardians</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">The Cardinals take on the Guardians in this dramatic fixture.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">14</span></div>
+        <div class="event-name">St. Louis Blues v. Pittsburgh Penguins</div>
+        <div class="event-org">NHL</div>
+        <div class="event-loc">Enterprise Center</div>
+        <div class="event-desc">The Blues face the Penguins at Enterprise Center.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">15</span></div>
+        <div class="event-name">St. Louis Cardinals v. Cleveland Guardians</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">Cleveland returns to Busch Stadium to take on the Cardinals once again.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">24</span></div>
+        <div class="event-name">St. Louis Cardinals v. Seattle Mariners</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">The Mariners travel from the Pacific Ocean to the Mississippi River to take on the Cardinals.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">25</span></div>
+        <div class="event-name">St. Louis Cardinals v. Seattle Mariners</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">The Cardinals play the Mariners at Busch Stadium for their second meeting in two days.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">25</span></div>
+        <div class="event-name">San Jose Earthquakes v. St. Louis City SC</div>
+        <div class="event-org">MLS</div>
+        <div class="event-loc">Energizer Park</div>
+        <div class="event-desc">San Jose comes to Energizer Park to face St. Louis.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">Apr</span><span class="day">26</span></div>
+        <div class="event-name">St. Louis Cardinals v. Seattle Mariners</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">The Cardinals play the Mariners at Busch Stadium for their third meeting in three days.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">May</span><span class="day">1</span></div>
+        <div class="event-name">St. Louis Cardinals v. Los Angeles Dodgers</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">Los Angeles meets St. Louis in Busch Stadium in this classic MLB showdown.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">May</span><span class="day">2</span></div>
+        <div class="event-name">St. Louis Cardinals v. Los Angeles Dodgers</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">This is Day 2 of St. Louis' series against Los Angeles.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">May</span><span class="day">3</span></div>
+        <div class="event-name">St. Louis Cardinals v. Los Angeles Dodgers</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">This is the final day of this series.</div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-date"><span class="month">May</span><span class="day">4</span></div>
+        <div class="event-name">St. Louis Cardinals v. Milwaukee Brewers</div>
+        <div class="event-org">MLB</div>
+        <div class="event-loc">Busch Stadium</div>
+        <div class="event-desc">This is St. Louis' first matchup against Milwaukee this season.</div>
+      </div>
+
+    </div>
+
+    <div class="reveal" style="margin-top:3rem; padding:2rem; background:rgba(247,243,238,0.07); border-radius:12px; border:1px solid rgba(247,243,238,0.12);">
+      <p style="color:rgba(247,243,238,0.6); font-size:0.88rem; line-height:1.7;">
+        <strong style="color:var(--gold);">Note:</strong> Event details are subject to change.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>STL Community<span>Hub</span></h3>
+      <p>A free directory of St. Louis community resources connecting residents with the support they need.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resource Directory</a></li>
+        <li><a href="events.html">Sports Events</a></li>
+        <li><a href="submit.html">Add a Resource</a></li>
+        <li><a href="reference.html">References</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Help</h4>
+      <ul>
+        <li><a href="#">Dial 2-1-1</a></li>
+        <li><a href="resources.html">Browse Resources</a></li>
+        <li><a href="submit.html">Submit Resource</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Crisis Lines</h4>
+      <ul>
+        <li><a href="#">2-1-1 (General)</a></li>
+        <li><a href="#">(314) 647-4357</a></li>
+        <li><a href="#">(314) 533-2241</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 St. Louis Community Resource Hub.</span>
+    <span>All resources are free or low-cost.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
